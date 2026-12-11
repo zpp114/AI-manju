@@ -1,0 +1,34 @@
+# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and build outputs
+**/node_modules
+**/dist
+
+# Local SQLite and caches
+backend/data
+
+# OS/editor noise
+.DS_Store
+
+# Private working documents and local samples
+*.docx
+*.pptx
+/PROJECT_CONTEXT.md
+/sample-shot*
+
+# Local tooling, logs and databases
+.npm-cache/
+.pnpm-store/
+*.log
+*.sqlite*
+*.db
+*.pem
+*.key
+
+# Unused starter assets
+/frontend/src/assets/
+/frontend/src/counter.ts
+/frontend/public/icons.svg
